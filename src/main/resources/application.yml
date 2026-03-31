@@ -1,0 +1,13 @@
+spring:
+    application:
+        name: trpg-bestiario
+    data:
+        mongodb:
+            username: glage
+            password: glage
+            host: host.docker.internal
+            port: 27017
+            database: bestiario
+            authentication-database: admin
+server:
+    port: 8082
